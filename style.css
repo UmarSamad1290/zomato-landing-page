@@ -1,0 +1,359 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+body{
+  font-family: 'Merriweather', serif;
+  background-color: #ebf2ff;
+}
+ 
+.navbar {
+    padding: 30px;
+    display:flex;
+    align-items:center;
+    justify-content: space-around;
+    background-color: #fff;
+}
+
+.navbar__brand{
+    width: 100px;
+}
+.navbar__logo{
+    width: 100%;
+}
+
+.button__primary {
+    background-image: linear-gradient(
+        to right,
+        #ff512f 0%,
+        #dd2476 51%,
+        #ff512f 100%
+    );
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.button__primary:hover {
+    border: 2px solid #ff6767;
+    cursor: pointer;
+}
+
+.container{
+    max-width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.hero__image__container{
+    width: 100%;
+}
+
+.hero__image{
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%) ;
+}
+
+.hero__text{
+  font-weight: 800;
+  font-size: 30x;
+  margin: 20px 0px;  
+  color: #1d3557;
+}
+
+.food__card__description{
+    padding: 15px;
+}
+
+
+.food__card{
+    background-color: #f9f9f9;
+    border-radius: 8px 8px 0 0;
+}
+
+.food__card__image__container{
+    width: 100%;
+}
+
+.food__image{
+    border-radius: 8px 8px 0 0;
+    width: 100%;
+}
+
+.explore__menu__text{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30x;
+    font-weight: 800;
+  color: #1d3557;
+}
+/**/
+.restaurant__img__1,.restaurant__img__4{
+    width: 45%;
+    border-radius: 8px;
+}
+
+.restaurant__img__2,.restaurant__img__3{
+    
+    width: 55%;
+    border-radius: 8px;
+}
+
+.restaurant__order__images__section__top,.restaurant__order__images__section__bottom{
+    display: flex;
+}
+
+.restaurant__order__images__section__bottom{
+    margin-top: 8px;
+}
+
+.restaurant__img__1{
+    margin-right: 8px;
+}
+
+.restaurant__img__3{
+    margin-right: 8px;
+}
+
+.restaurant__order__text__heading{
+    font-size: 20px;
+    color: #1d3557;
+    text-align: center;
+    font-weight: 1000;
+    margin-bottom: 20px;
+}
+
+    .email__updates__section{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    }
+
+    .email__text__heading__section{
+        color: #1d3557;
+        font-weight: 800;
+    }
+
+    .get__updates__button {
+    background-image: linear-gradient(
+        to right,
+        #ff512f 0%,
+        #dd2476 51%,
+        #ff512f 100%
+    );
+    color: #fff;
+    border: none;
+    /* padding: 6px 12px; */
+    height: 24px;
+    padding: 0 12px;
+    border-radius: 6px;
+    font-weight: 400;
+    font-size: 10px;
+}
+
+.get__updates__button:hover {
+    border: 2px solid #ff6767;
+    cursor: pointer;
+}
+
+.email__updates__input{
+    background-color: rgb(252, 237, 240);
+    border: 1px solid rgb(238, 137, 160);
+    font-size: 11px;
+    height: 22px;
+    border-radius: 6px;
+    padding-left: 8px;
+    padding-right: 8px;
+    width: 140px;
+    outline: none;
+
+}
+
+.email__updates__container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    margin-bottom: 70px;
+}
+
+.restaurant__hall__image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(50%);
+    border-radius: 8px;
+
+}
+
+.restaurant__view__section{
+    position: relative;
+    width: 96%;
+    margin: 0 auto;
+    height: 120px;
+    overflow: hidden;
+    /* opacity: 65%; */
+    margin-bottom: 50px;
+}
+
+.restaurant__view__text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fff;
+    text-align: center;
+    font-size: 13px;
+}
+
+.footer__section{
+    max-width: 100%;
+background-image: 
+linear-gradient(to right, #ff512f 0%, #dd2476 51%, #ff512f 100%);
+border-radius: 8px;
+}
+
+.footer__logo__section{
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .footer__list__section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-items: center;
+        list-style-type: none;
+        font-size: 12px;
+    }
+    
+.footer__logo__section > img{
+    width: 170px;
+    filter: brightness(0) invert(1);
+}
+@media (min-width: 768px){
+    .footer__logo__section{
+        color: #fff;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    .footer__list__section{
+        list-style-type: none;
+    }
+
+    .restaurant__view__section{
+    height: 200px;
+}
+
+.restaurant__view__text{
+    font-size: 18px;
+}
+
+
+
+
+    .restaurant__order__heading__section{
+        width: 50%;
+        /* background-color: aqua; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .restaurant__order__images__section{
+        width: 50%;
+    }
+
+    .restaurant__order__section{
+        display: flex;
+    }
+
+    .restaurant__order__text__heading{
+        text-align: start;
+        font-size: 35px;
+        font-weight: 900;
+
+    }
+    .explore__menu__lists{
+        margin-top: 40px;
+        display: flex;
+        gap: 15px;
+        padding: 0 30px;
+    }
+
+    .explore__menu__container{
+        position: relative;
+    }
+
+    .explore__menu__gradient__background{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: linear-gradient(
+        to right,
+        #ff512f 0%,
+        #dd2476 51%,
+        #ff512f 100%
+    );
+    z-index: -3;
+    transform: skewY(-5deg);
+    }
+
+    #pizza__card{
+        margin-top: -20px;
+        margin-bottom: 30px;
+    }
+
+    .navbar{
+        justify-content: space-between;
+        padding: 0px 30px;
+    }
+    .hero__container{
+        margin-top: 20px;
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+    }
+}
+
+@media(min-width: 1024px){
+    .container{
+        max-width: 70%;
+    }
+
+    .explore__menu__lists{
+        gap: 25px;
+    }
+
+    .navbar__brand{
+        width: 150px;
+    }
+    .button__primary{
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    .hero__description{
+        width: 100%;
+    .hero__text{
+        font-size: 35px;
+    }    
+    }
+
+    .explore__menu__text{
+        font-size: 30px;
+    }
+}
